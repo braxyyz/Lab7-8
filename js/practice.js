@@ -66,3 +66,14 @@ for (const product of products) {
 
 // Task 5: Function with a loop (totalPrice)
 
+function totalPrice(items) {
+    let total = 0;
+
+    for (const item of items) {
+        total = total + item.price;
+    }
+
+    return total;
+}
+
+show(`Total: $${totalPrice(products)}`);
