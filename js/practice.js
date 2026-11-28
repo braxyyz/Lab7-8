@@ -53,5 +53,16 @@ show("Warm-up page is working");
 
 // Task 4: Array of objects
 
+const products = [
+    { title: "Latte", category: "Coffee", price: 1.7 },
+    { title: "Cappuccino", category: "Coffee", price: 1.5 },
+    { title: "Americano", category: "Coffee", price: 1.5 },
+    { title: "Tea", category: "Tea", price: 1.0 }
+];
+
+for (const product of products) {
+    show(`${product.title}: $${product.price}`);
+}
 
 // Task 5: Function with a loop (totalPrice)
+
