@@ -18,7 +18,7 @@ function show(text) {
 
   visits = visits + 1
 
-  console.log(`Hello, ${name} from ${city}. Visits: ${visits}.`);
+  show(`Hello, ${name} from ${city}. Visits: ${visits}.`);
 
 /* Task 2: Function and if (ticketLabel) */
 
