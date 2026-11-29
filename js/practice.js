@@ -9,10 +9,7 @@ function show(text) {
   results.appendChild(li);
 }
 
-// Example of using it (you can delete this line):
-show("Warm-up page is working");
-
-// Task 1: Variables
+/* Task 1: Variables */
 
   const name = "Sam";
   const city = "Toronto";
@@ -23,7 +20,7 @@ show("Warm-up page is working");
 
   console.log(`Hello, ${name} from ${city}. Visits: ${visits}.`);
 
-// Task 2: Function and if (ticketLabel)
+/* Task 2: Function and if (ticketLabel) */
 
   function ticketLabel(age) {
       if (age < 12) {
@@ -39,7 +36,7 @@ show("Warm-up page is working");
   show(`Age 30: ${ticketLabel(30)}`);
   show(`Age 70: ${ticketLabel(70)}`);
 
-// Task 3: Array of places
+/* Task 3: Array of places */
 
   const places = ["Toronto", "New York", "London", "Sydney", "Singapore"];
 
@@ -50,8 +47,7 @@ show("Warm-up page is working");
   for (const place of places) {
       show(place);
 }
-
-// Task 4: Array of objects
+/*  Task 4: Array of objects */
 
 const products = [
     { title: "Latte", category: "Coffee", price: 1.7 },
@@ -64,7 +60,7 @@ for (const product of products) {
     show(`${product.title}: $${product.price}`);
 }
 
-// Task 5: Function with a loop (totalPrice)
+/* Task 5: Function with a loop (totalPrice) */
 
 function totalPrice(items) {
     let total = 0;
